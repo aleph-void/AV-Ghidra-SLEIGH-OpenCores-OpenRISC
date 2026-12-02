@@ -10,7 +10,7 @@ listed below.
 |---|---|
 | Selected source | [Spritetm/ghidra-or1k-le-hack](https://github.com/Spritetm/ghidra-or1k-le-hack), commit `14a432584b81e64a9bb8eee0b61bd4e298695fc7` (2026-02-09) |
 | Derived from | [smaeul/ghidra-or1k](https://github.com/smaeul/ghidra-or1k), commit `e8c7b4630bc2e5b7a8195128299f47dae24bf745` (2020-06-08); the Spritetm repository contains its full history |
-| Ghidra-Rare fork | [aleph-void/ghidra-or1k-le-hack](https://github.com/aleph-void/ghidra-or1k-le-hack/tree/ghidra-rare), branch `ghidra-rare`, commit `aba91c76a9322560d057e83e87c6acf4f93e9450` |
+| Ghidra-Rare fork | [aleph-void/AV-Ghidra-SLEIGH-OpenCores-OpenRISC](https://github.com/aleph-void/AV-Ghidra-SLEIGH-OpenCores-OpenRISC/tree/ghidra-rare), branch `ghidra-rare`, commit `aba91c76a9322560d057e83e87c6acf4f93e9450` |
 | License | Apache License 2.0 (`LICENSE`, unchanged) |
 | Original authors | Samuel Holland ([@smaeul](https://github.com/smaeul)): the OpenRISC 1000 processor, SPR list generator (`sprs.py`), patterns and exception-vector symbols. Jeroen Domburg ([@Spritetm](https://github.com/Spritetm)): the little-endian, no-delay-slot variant for hx330x chips |
 | Also reviewed | [CUB3D/Ghidra-Aeon](https://github.com/CUB3D/Ghidra-Aeon) (Apache-2.0, Callum Thomson [@CUB3D](https://github.com/CUB3D), with Luke M), a fork of smaeul's module for the AEON1 ISA. Its changes (`b.` mnemonics, `b.subb`, r3 return values) are specific to AEON and were not borrowed |

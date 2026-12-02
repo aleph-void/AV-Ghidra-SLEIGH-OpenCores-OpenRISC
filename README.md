@@ -4,7 +4,7 @@
 > releases and test suites; see [GHIDRA-RARE.md](GHIDRA-RARE.md) for the test results and
 > remaining gaps, and [CREDITS.md](CREDITS.md) for the original authors and every change.
 > Prebuilt zips for Ghidra 12.1.3, 12.1.4 and 12.2 are on this fork's
-> [Releases page](https://github.com/aleph-void/ghidra-or1k-le-hack/releases). The original
+> [Releases page](https://github.com/aleph-void/AV-Ghidra-SLEIGH-OpenCores-OpenRISC/releases). The original
 > README follows; only the parts that are no longer correct were changed (marked *Ghidra-Rare*).
 
 This is a fork of https://github.com/smaeul/ghidra-or1k with support for the hx330x chip.
@@ -34,7 +34,7 @@ The original steps were:
 into `Ghidra/Processors` is no longer enough on its own. Install it one of these ways:
 
 - **Release zip:** download the zip for your Ghidra version from the
-  [Releases page](https://github.com/aleph-void/ghidra-or1k-le-hack/releases), then in Ghidra
+  [Releases page](https://github.com/aleph-void/AV-Ghidra-SLEIGH-OpenCores-OpenRISC/releases), then in Ghidra
   use *File > Install Extensions*, add the zip, and restart Ghidra.
 - **From source:** `GHIDRA_INSTALL_DIR=/path/to/ghidra_12.1.4_PUBLIC gradle buildExtension`,
   then install the zip from `dist/` the same way.
